@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+    <form class="form-card">
+    <h1>Registration Form</h1>
+    <label for="Name">Name:</label>
+    <input type="text" id="Name" name="Name" placeholder="Enter your Name:" required>
+
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your Email:" required>
+    <br><br>
+
+
+    <label for="Phone number">Phone Number:</label>
+    <input type="tel" id="Phone number" name="Phone Number" placeholder="Enter your Phone Number" required>
+    <br><br>
+    <label for="DOB">Date of Birth:</label>
+    <input type="Date" id="DOB" name="DOB" placeholder="Enter Your Date of Birth" required>
+    <br><br>
+
+
+  <div class="gender-group">
+    <p>Select your Gender:</p>
+
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+</div>
+    <label for="Course">Choose your Course</label>
+    <select id="Course" name="Course">
+      <option value="bca">BCA</option>
+      <option value="bba">BBA</option>
+      <option value="mca">MCA</option>
+      <option value="mba">MBA</option>
+    </select>
+    <br><br>
+    <label for="Address">Address:</label>
+    <textarea id="Address" name="Address" placeholder="Enter your current address:" rows="4" cols="20"></textarea>
+    <br><br>
+    <button type="submit">Submit Form</button>
+  </form>
+</body>
